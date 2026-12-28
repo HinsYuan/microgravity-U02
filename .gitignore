@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.numba_cache/
+CSV/
+results/
+figures/
+REQ
+cat > "$STAGE/compute/02_mapping/README.md" <<'MD'
+# Mapping computation
+
+Frozen scripts that produce the source tables for the local mapping comparison, input constraints, profile/SVD/Fisher/equivalence diagnostics, and Sobol indices. Run in this order: `01_precompute_response_curves.py`, `02_input_constraints.py`, `03_fit_identifiability.py`, `05_sobol_mapping.py`.
+
+`common.py` points `MODEL_SRC` at ../../model. Outputs go to `CSV/` beside these scripts.
+MD
+cat > "$STAGE/compute/05_timescales/README.md" <<'MD'
+# Time-scale computation
+
+Frozen scripts that build the 3/7/14-day anchored and loading-prior ECS trajectories and drive the 26-state NVC model. Run `01_build_trajectories.py` first, then `02_run_nvc.py`.
+
+`common.py` points `MG3_SRC` at ../../model. Outputs go to `results/` beside these scripts.
+MD
+find "$STAGE" -maxdepth 3 -type f | sort
