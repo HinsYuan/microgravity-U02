@@ -16,7 +16,6 @@ from matplotlib.patches import Patch, Rectangle
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 FIG = ROOT / "figures"
-FIG.mkdir(exist_ok=True, parents=True)
 ACTIVE_DATA = DATA
 
 
@@ -170,7 +169,7 @@ def fig1() -> None:
 
     fig.text(0.055, 0.010,
              "Fits use two free parameters per mapping (n=9 model-internal outputs); bands are the Luo input 95% CI. "
-             "Reference: 26-state model output, not an NVC observation. Fit metrics are in Table 2.",
+             "Reference: 26-state model output, not an NVC observation. Fit metrics are in Supplementary Table S1.",
              ha="left", va="bottom", fontsize=9.2, color="#555555")
     save(fig, "fig1_mapping_identifiability")
 
