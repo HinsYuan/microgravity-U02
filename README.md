@@ -4,7 +4,7 @@ Code and frozen data for the U02 paper:
 
 **What can ECS measurements constrain about NVC under microgravity? Mapping identifiability and experimental design** (Journal of Theoretical Biology revision).
 
-The latest release `v1.1.0` contains the JTB figure scripts and the frozen figure/table data (`U02_JTB_code_and_data.zip`).
+The latest release `v1.1.1` contains the JTB figure scripts and the frozen figure/table data (`U02_JTB_code_and_data.zip`).
 
 ## Layout
 ```
